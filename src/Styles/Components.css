@@ -1,0 +1,128 @@
+/* Chat input area + its controls. */
+
+.chat-input-wrap {
+  padding: 10px 20px 16px;
+  background: linear-gradient(
+    to bottom,
+    rgba(246, 248, 251, 0),
+    var(--bg) 30%
+  );
+}
+
+.mode-row {
+  width: min(820px, 100%);
+  margin: 0 auto 8px;
+  display: flex;
+  gap: 8px;
+}
+.mode-btn {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text-soft);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: 0.14s ease;
+}
+.mode-btn:hover {
+  border-color: var(--border-strong);
+}
+.mode-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.chat-input-box {
+  width: min(820px, 100%);
+  margin: 0 auto;
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  padding: 8px 8px 8px 10px;
+  box-shadow: var(--shadow);
+  transition: 0.18s ease;
+}
+.chat-input-box:focus-within {
+  border-color: #aeb8c7;
+  box-shadow: 0 8px 30px rgba(30, 42, 60, 0.12);
+}
+
+.chat-input-box textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 22px;
+  min-height: 24px;
+  max-height: 150px;
+  padding: 8px 0;
+}
+.chat-input-box textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.attach-btn {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.14s ease;
+  flex: 0 0 auto;
+}
+.attach-btn:hover:not(:disabled) {
+  background: #eef1f6;
+}
+.attach-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.send-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 11px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 19px;
+  cursor: pointer;
+  transition: 0.16s ease;
+  flex: 0 0 auto;
+}
+.send-btn:hover:not(:disabled) {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+.send-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.chat-input-foot {
+  width: min(820px, 100%);
+  margin: 8px auto 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 10.5px;
+}
+
+@media (max-width: 860px) {
+  .chat-input-wrap {
+    padding: 8px 12px 12px;
+  }
+  .msg-bubble {
+    max-width: 86%;
+  }
+}

@@ -1,0 +1,368 @@
+* {
+  box-sizing: border-box;
+}
+
+.main1_Home {
+  min-height: 100vh;
+  width: 100%;
+  background: #f6f8fb;
+  color: #172033;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+.container1_Home {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+
+.header_Home {
+  height: 76px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid #e8ebf0;
+  display: flex;
+  align-items: center;
+  padding: 0 34px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand_Home {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.brandLogo_Home {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #172033;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.brand_Home h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.2px;
+}
+
+.brand_Home span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 3px;
+  color: #7b8494;
+  font-size: 12px;
+}
+
+.statusDot_Home {
+  width: 7px;
+  height: 7px;
+  background: #28a66f;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* ================= CHAT AREA ================= */
+
+.chatArea_Home {
+  flex: 1;
+  width: 100%;
+  overflow-y: auto;
+  padding: 40px 20px 170px;
+}
+
+.welcome_Home {
+  width: min(720px, 100%);
+  margin: 80px auto 0;
+  text-align: center;
+}
+
+.welcomeIcon_Home {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 22px;
+  border-radius: 16px;
+  background: white;
+  border: 1px solid #e5e9ef;
+  box-shadow: 0 8px 25px rgba(25, 35, 50, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  color: #39475d;
+}
+
+.welcome_Home h2 {
+  margin: 0;
+  font-size: 29px;
+  font-weight: 650;
+  letter-spacing: -0.8px;
+  color: #172033;
+}
+
+.welcome_Home p {
+  margin: 12px 0 28px;
+  color: #7b8494;
+  font-size: 14px;
+}
+
+.suggestions_Home {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.suggestions_Home button {
+  border: 1px solid #e0e5ec;
+  background: white;
+  color: #475268;
+  padding: 11px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.suggestions_Home button:hover {
+  border-color: #b8c1ce;
+  background: #fafbfc;
+  transform: translateY(-1px);
+}
+
+/* ================= MESSAGES ================= */
+
+.messages_Home {
+  width: min(850px, 100%);
+  margin: 0 auto;
+}
+
+.messageRow_Home {
+  display: flex;
+  margin-bottom: 25px;
+  gap: 11px;
+}
+
+.userRow_Home {
+  justify-content: flex-end;
+}
+
+.assistantRow_Home {
+  justify-content: flex-start;
+}
+
+.avatar_Home {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #172033;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.message_Home {
+  max-width: 72%;
+  padding: 12px 15px;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.userMessage_Home {
+  background: #172033;
+  color: white;
+  border-radius: 15px 15px 4px 15px;
+}
+
+.assistantMessage_Home {
+  background: white;
+  color: #303a4d;
+  border: 1px solid #e4e8ee;
+  border-radius: 4px 15px 15px 15px;
+}
+
+/* ================= TYPING ================= */
+
+.typing_Home {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 15px 18px;
+}
+
+.typing_Home span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #929baa;
+  animation: typingAnimation 1.2s infinite ease-in-out;
+}
+
+.typing_Home span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing_Home span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes typingAnimation {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+/* ================= INPUT ================= */
+
+.inputSection_Home {
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  padding: 18px 20px 15px;
+  background: linear-gradient(
+    to bottom,
+    rgba(246, 248, 251, 0),
+    #f6f8fb 25%
+  );
+}
+
+.inputBox_Home {
+  width: min(850px, 100%);
+  min-height: 58px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #dfe4eb;
+  border-radius: 17px;
+  display: flex;
+  align-items: flex-end;
+  padding: 8px 9px 8px 17px;
+  box-shadow: 0 8px 30px rgba(30, 42, 60, 0.08);
+  transition: 0.2s ease;
+}
+
+.inputBox_Home:focus-within {
+  border-color: #aeb8c7;
+  box-shadow: 0 8px 30px rgba(30, 42, 60, 0.11);
+}
+
+.inputBox_Home textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: #20293a;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 22px;
+  min-height: 38px;
+  max-height: 130px;
+  padding: 8px 0;
+}
+
+.inputBox_Home textarea::placeholder {
+  color: #9aa2ae;
+}
+
+.sendButton_Home {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 11px;
+  background: #172033;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sendButton_Home:hover:not(:disabled) {
+  background: #27334a;
+  transform: translateY(-1px);
+}
+
+.sendButton_Home:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.footerText_Home {
+  margin: 9px 0 0;
+  text-align: center;
+  color: #9aa2ae;
+  font-size: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+  .header_Home {
+    height: 68px;
+    padding: 0 18px;
+  }
+
+  .chatArea_Home {
+    padding: 25px 15px 150px;
+  }
+
+  .welcome_Home {
+    margin-top: 60px;
+  }
+
+  .welcome_Home h2 {
+    font-size: 24px;
+  }
+
+  .suggestions_Home {
+    flex-direction: column;
+  }
+
+  .suggestions_Home button {
+    width: 100%;
+  }
+
+  .message_Home {
+    max-width: 86%;
+  }
+
+  .inputSection_Home {
+    padding: 12px 12px 10px;
+  }
+
+  .footerText_Home {
+    font-size: 9px;
+  }
+}
